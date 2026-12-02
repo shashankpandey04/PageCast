@@ -76,12 +76,6 @@ const speakers: Speaker[] = [
     bio: "Founding Engineer at Stamina (ex-founder of Relio) and a 3x founding engineer, building customer-acquisition tools for B2B SMBs. He speaks on startup engineering and cloud infrastructure.",
     photoUrl: "https://static.awslpu.in/Anurag%20Pandey.jpg",
   },
-  {
-    name: "Anubhav Jaiswal",
-    title: "SDE, agasty.ai",
-    bio: "SDE at agasty.ai, which is building a Guardian AI for schools, and former Executive Lead of AWS Student Builders Group. His focus areas are AI/ML, web and Android development, and community leadership.",
-    photoUrl: "https://static.awslpu.in/Anubhav%20Jaiswal.jpg",
-  },
 ];
 
 export default function SpeakersScreen() {
@@ -163,7 +157,7 @@ export default function SpeakersScreen() {
 
       {/* Bottom Progress & Next Up */}
       <footer className="relative z-10 border-t border-white/15 pt-5 flex items-center justify-between gap-8">
-        <div className="flex-1 grid grid-cols-12 gap-1.5">
+        <div className="flex-1 grid grid-cols-11 gap-1.5">
           {speakers.map((s, idx) => (
             <div
               key={s.name}

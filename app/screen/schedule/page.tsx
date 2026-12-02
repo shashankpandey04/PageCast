@@ -11,7 +11,7 @@ const DAYS = [
       { time: "09:00 AM", label: "Registration & AWS SBG Intro · Ashish" },
       { time: "10:00 AM", label: "AWS Introductory Session & Felicitation" },
       { time: "10:30 AM", label: "Opening Keynotes · Abhishek, Srivathsan" },
-      { time: "11:30 AM", label: "Speakers · Shrishti, Karan Vichare, Anubhav" },
+      { time: "11:30 AM", label: "Speakers · Shrishti, Karan Vichare" },
       { time: "02:00 PM", label: "Parallel Technical Workshops (5 Rooms)" },
     ],
   },

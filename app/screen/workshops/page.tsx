@@ -27,7 +27,7 @@ const WORKSHOPS = [
   {
     room: "25-502",
     day1Topic: "Building AI Agents with Strands SDK",
-    day1Speaker: "Anurag Pandey & Anubhav",
+    day1Speaker: "Anurag Pandey",
     day2Topic: "Kiro Express",
     day2Speaker: "Amandeep Singh",
   },
